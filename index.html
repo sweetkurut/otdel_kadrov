@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Презентация HR-отдела</title>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <link
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="./app.css" />
+    </head>
+    <body>
+        <h1>Система отдела кадров (HR)</h1>
+
+        <nav>
+            <a href="#structure">Структура</a>
+            <a href="#roles">Должности</a>
+            <a href="#documents">Документы</a>
+            <a href="#processes">Процессы</a>
+            <a href="#kpi">KPI</a>
+        </nav>
+
+        <div class="container">
+            <!-- Секции -->
+            <section id="structure">
+                <h2><i class="fas fa-sitemap icon hr-icon"></i>1. Структура HR-отдела</h2>
+                <ul>
+                    <li><i class="fas fa-user-tie icon"></i>Руководство HR</li>
+                    <li><i class="fas fa-user-plus icon recruit-icon"></i>Подбор персонала</li>
+                    <li><i class="fas fa-file-alt icon admin-icon"></i>Кадровое делопроизводство</li>
+                    <li><i class="fas fa-chalkboard-teacher icon ld-icon"></i>Обучение и развитие</li>
+                    <li><i class="fas fa-tachometer-alt icon performance-icon"></i>Оценка эффективности</li>
+                    <li><i class="fas fa-users icon culture-icon"></i>Корпоративная культура</li>
+                    <li><i class="fas fa-hard-hat icon safety-icon"></i>Охрана труда</li>
+                </ul>
+
+                <div class="chart" id="chart">
+                    <div class="node" style="top: 50%; left: 50%">HR Director</div>
+                    <div class="node" style="top: 15%; left: 50%">Recruiting</div>
+                    <div class="node" style="top: 85%; left: 50%">HR Admin</div>
+                    <div class="node" style="top: 50%; left: 80%">L&D</div>
+                    <div class="node" style="top: 50%; left: 20%">Performance</div>
+                    <div class="node" style="top: 20%; left: 20%">Culture</div>
+                    <div class="node" style="top: 80%; left: 80%">Safety</div>
+                </div>
+            </section>
+
+            <section id="roles">
+                <h2>2. Должности и функции</h2>
+                <div class="card">
+                    <h3>HR Director</h3>
+                    <p>Управление стратегией, контроль HR-процессов, бюджетирование, отчётность.</p>
+                </div>
+                <div class="card">
+                    <h3>Рекрутер</h3>
+                    <p>Поиск кандидатов, интервью, адаптация и сопровождение сотрудников.</p>
+                </div>
+                <div class="card">
+                    <h3>HR-администратор</h3>
+                    <p>Документооборот, табель, графики отпусков, отчётность, соблюдение закона.</p>
+                </div>
+                <div class="card">
+                    <h3>L&D Specialist</h3>
+                    <p>Обучение, тренинги, развитие компетенций, наставничество.</p>
+                </div>
+                <div class="card">
+                    <h3>Performance Analyst</h3>
+                    <p>Оценка KPI, премирование, аналитика, удержание сотрудников.</p>
+                </div>
+                <div class="card">
+                    <h3>Corporate Culture Specialist</h3>
+                    <p>Организация мероприятий, внутренняя коммуникация, вовлечённость.</p>
+                </div>
+                <div class="card">
+                    <h3>Safety Officer</h3>
+                    <p>Инструктажи, контроль охраны труда, аудит условий, предотвращение рисков.</p>
+                </div>
+            </section>
+
+            <section id="documents">
+                <h2>3. Основные документы HR</h2>
+                <ul>
+                    <li>Трудовой договор и дополнительные соглашения</li>
+                    <li>Приказы о приёме, переводе, увольнении</li>
+                    <li>Табель, графики отпусков</li>
+                    <li>Положения о KPI, премиях, корпоративных правилах</li>
+                    <li>Документы по обучению и аттестации</li>
+                </ul>
+            </section>
+
+            <section id="processes">
+                <h2>4. Основные HR-процессы</h2>
+                <ul>
+                    <li>Onboarding / Адаптация новых сотрудников</li>
+                    <li>Offboarding / Увольнение и Exit-интервью</li>
+                    <li>Performance Review / Аттестации и оценка KPI</li>
+                    <li>Процесс найма: поиск → интервью → оффер → адаптация</li>
+                    <li>Обучение и развитие: планирование курсов, трекинг прогресса</li>
+                </ul>
+            </section>
+
+            <section id="kpi">
+                <h2>5. KPI и HR-метрики</h2>
+                <ul>
+                    <li>Time-to-Hire</li>
+                    <li>Cost-per-Hire</li>
+                    <li>Retention Rate</li>
+                    <li>Employee Engagement</li>
+                    <li>Effectiveness of Training</li>
+                    <li>Turnover Rate</li>
+                </ul>
+            </section>
+        </div>
+
+        <script src="./main.js"></script>
+    </body>
+</html>
